@@ -1,0 +1,10 @@
+# Upstream reference checkout. The flake consumes it as a git input
+# (github:Zagitta/gpu-unlock), so it is not part of this repository.
+/gpu-unlock/
+
+# Nix build results
+/result
+/result-*
+
+# direnv
+/.direnv/
